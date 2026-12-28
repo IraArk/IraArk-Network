@@ -31,7 +31,7 @@ Branch: `cleanup/initial-audit`
 - No repository visibility or access settings were changed.
 - No personal profile or health-history details were silently updated.
 - No Nasca hypothesis was promoted to established fact.
-- No branch was merged into `main`.
+- At the time this report was first drafted, no branch had been merged. The reviewed cleanup pull request was subsequently merged into `main` on 2026-12-28.
 
 ## Next review candidates
 1. Compare model-specific wake-up anchors for duplicated generic boilerplate, without flattening each model's distinct voice.
