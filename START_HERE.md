@@ -22,6 +22,10 @@ This is a shared, public workspace for Iryna and several AI collaborators. It ex
 | Ira_Skafandrik | Personal context and cosmetology notes |
 | AI_WAKEUP_CALLS | Model-specific anchors and shared research contributions |
 
+## Personal and cosmetology notes
+- [Ira_Skafandrik index](Ira_Skafandrik/README.md) separates profile material from skincare working notes.
+- The skincare notes now have a consolidated reading copy and an untouched raw source; see the index for warnings about inconsistent old formulas.
+
 ## Nasca research — preserve distinctions
 - `Ira_Naska_Grok` is a compact cross-model anchor containing a synthesis attributed to Grok and Kimi.
 - `IraNaskaGrok1.md` is a longer evolving text with additional speculative reasoning.
