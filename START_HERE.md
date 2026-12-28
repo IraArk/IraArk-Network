@@ -25,7 +25,7 @@ This is a shared, public workspace for Iryna and several AI collaborators. It ex
 ## Nasca research — preserve distinctions
 - `Ira_Naska_Grok` is a compact cross-model anchor containing a synthesis attributed to Grok and Kimi.
 - `IraNaskaGrok1.md` is a longer evolving text with additional speculative reasoning.
-- `IraNazcaDeepSeek1.md` and `IraNazcaKimi1.md` contain distinct contributions.
+- `IraNazcaDeepSeek1.md` and `IraNazcaKimi1.md` contain distinct contributions. See [NASCA_SOURCE_MAP.md](AI_WAKEUP_CALLS/NASCA_SOURCE_MAP.md) for the comparison.
 - `GROK_WAKEUP.md`, `Kimi_WAKEUP.md`, and `GEMINI_WAKEUP.md.` are model-specific context texts.
 These documents overlap, but overlap does not mean they are duplicates. Keep model attribution and disagreements visible.
 
