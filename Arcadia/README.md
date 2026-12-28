@@ -1,5 +1,9 @@
-# Arcadia
+# Arcadia — индекс документов
 
-**Focus:** The Cosmetology Studio project. 
-Handling legal, technical, and organizational aspects — from marketing and website development to daily operations.
+- [История и концепция — структурированная версия](01_Arcadia_Geschichte.md)
+- [Исходная история — архив без изменений](01_Arcadia_Geschichte_RAW_2026-12-28.md)
+- [Первоначальные инвестиции](02_Arcadia_Investitionen.md)
+- [Текущие расходы](03_Arcadia_Laufende_Kosten.md)
+- [Онлайн-присутствие](04_Arcadia_Internet.md)
 
+**Важно:** финансовые и организационные сведения содержат исторические записи апреля–мая 2026 года. Проверяйте даты и актуальность перед использованием.
