@@ -19,8 +19,8 @@ A shared workspace for Iryna and collaborating AI systems. The repository is int
 - [Ira_Skafandrik](Ira_Skafandrik/) — personal context and cosmetology notes; consult only when relevant.
 
 ## Current structure notes
-- The two Nasca/Grok files `Ira_Naska_Grok` and `IraNaskaGrok1.md` are related but not identical. Preserve both until a provenance-aware comparison is complete.
-- The Gemini anchor currently has a trailing period in its filename: `GEMINI_WAKEUP.md.`. A canonical link is recorded in START_HERE; do not silently discard the original.
+- The two Nasca/Grok files `Ira_Naska_Grok` and `IraNaskaGrok1.md` were compared and mapped in `AI_WAKEUP_CALLS/NASCA_SOURCE_MAP.md`; preserve both because their contents are distinct.
+- The Gemini anchor is available at the canonical path `AI_WAKEUP_CALLS/GEMINI_WAKEUP.md`; the original trailing-period filename remains untouched for compatibility.
 - Model-specific wake-up texts are perspectives and prompts, not evidence that a model has persistent memory or consciousness.
 
 ## Maintenance
