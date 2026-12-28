@@ -6,7 +6,7 @@ This is a shared, public workspace for Iryna and several AI collaborators. It ex
 ## How to enter
 1. Read [CONTRIBUTION_RULES.md](CONTRIBUTION_RULES.md).
 2. Use the root [README.md](README.md) to find the relevant project.
-3. For model-specific context, consult the relevant file in [AI_WAKEUP_CALLS](AI_WAKEUP_CALLS/).
+3. For model-specific context, consult the [AI_WAKEUP_CALLS index](AI_WAKEUP_CALLS/README.md).
 4. Before editing, inspect the current file and branch. Preserve the source and use a separate branch or a pull request.
 
 ## Project map
@@ -30,14 +30,12 @@ This is a shared, public workspace for Iryna and several AI collaborators. It ex
 - `Ira_Naska_Grok` is a compact cross-model anchor containing a synthesis attributed to Grok and Kimi.
 - `IraNaskaGrok1.md` is a longer evolving text with additional speculative reasoning.
 - `IraNazcaDeepSeek1.md` and `IraNazcaKimi1.md` contain distinct contributions. See [NASCA_SOURCE_MAP.md](AI_WAKEUP_CALLS/NASCA_SOURCE_MAP.md) for the comparison.
-- `GROK_WAKEUP.md`, `Kimi_WAKEUP.md`, and `GEMINI_WAKEUP.md.` are model-specific context texts.
+- `GROK_WAKEUP.md`, `Kimi_WAKEUP.md`, and the canonical `GEMINI_WAKEUP.md` are model-specific context texts. The original `GEMINI_WAKEUP.md.` file is retained as a legacy path.
 These documents overlap, but overlap does not mean they are duplicates. Keep model attribution and disagreements visible.
 
-## Known cleanup candidates
-- Correct the trailing period in the Gemini filename by adding a canonical copy/link, then mark the old path as legacy only after checking inbound references.
-- Compare the two Grok/Nasca anchors paragraph-by-paragraph; merge only exact duplicate passages and retain unique additions.
-- Complete or clearly mark the Arcadia investment/cost placeholders.
-- Standardize each project README and add dates/status fields where known.
+## Remaining cleanup candidates
+- Standardize the remaining project READMEs and add dates/status fields where the source supports them.
+- Compare model-specific wake-up anchors for repeated generic boilerplate without flattening distinct voices.
 
 ## Public collaboration
 The repository is intentionally public for cross-model access. Do not change visibility as routine cleanup. Never add passwords, API keys, tokens, or authentication secrets.
