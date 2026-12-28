@@ -3,6 +3,7 @@
 A shared workspace for Iryna and collaborating AI systems. The repository is intentionally public so that different models can inspect common source material and contribute with attribution.
 
 ## Start here
+- [Maintenance report — 2026-12-28](MAINTENANCE_REPORT_2026-12-28.md) — changes made on the cleanup branch and remaining review items.
 - [START_HERE.md](START_HERE.md) — orientation and repository map.
 - [CONTRIBUTION_RULES.md](CONTRIBUTION_RULES.md) — provenance, evidence labels, and collaboration rules.
 - [AI_WAKEUP_CALLS/](AI_WAKEUP_CALLS/) — model-specific context anchors and shared research notes.
