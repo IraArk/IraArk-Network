@@ -9,6 +9,7 @@ This is a shared, public workspace for Iryna and several AI collaborators. It ex
 3. Consult the [AI_WAKEUP_CALLS index](AI_WAKEUP_CALLS/README.md) for model-specific context and research contributions.
 4. Open the relevant project index before reading its files.
 5. For the complete cross-repository inventory, use the [GitHub Materials Map](https://github.com/IraArk/ARK-Memory/blob/main/GITHUB_MATERIALS_MAP.md).
+6. For the latest editorial changes, read [MAINTENANCE_REPORT_2026-12-29.md](MAINTENANCE_REPORT_2026-12-29.md).
 
 ## Project map
 | Area | Purpose |
