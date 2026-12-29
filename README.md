@@ -6,8 +6,9 @@
 1. [START_HERE.md](START_HERE.md) — orientation and project map.
 2. [CONTRIBUTION_RULES.md](CONTRIBUTION_RULES.md) — provenance, evidence, editing and collaboration rules.
 3. [AI_WAKEUP_CALLS/](AI_WAKEUP_CALLS/) — model-specific context anchors and cross-model research.
-4. [MAINTENANCE_REPORT_2026-12-28.md](MAINTENANCE_REPORT_2026-12-28.md) — record of the first structural/editorial pass.
-5. [Cross-repository materials map](https://github.com/IraArk/ARK-Memory/blob/main/GITHUB_MATERIALS_MAP.md) — full map of the connected GitHub workspace.
+4. [MAINTENANCE_REPORT_2026-12-29.md](MAINTENANCE_REPORT_2026-12-29.md) — current documentation-standardization pass.
+5. [MAINTENANCE_REPORT_2026-12-28.md](MAINTENANCE_REPORT_2026-12-28.md) — first structural/editorial pass.
+6. [Cross-repository materials map](https://github.com/IraArk/ARK-Memory/blob/main/GITHUB_MATERIALS_MAP.md) — full map of the connected GitHub workspace.
 
 ## Project areas
 - [Arcadia](Arcadia/README.md) — cosmetology studio history and business records.
