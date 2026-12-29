@@ -26,6 +26,7 @@ The goal was to establish a consistent documentation structure without flattenin
 ### ARK-Memory
 - Updated the root README to include the central map and clarify the reading order.
 - Preserved the foundation and Fred contribution as separately attributed historical material.
+- Added a proofread Fred reading copy and retained the pre-proofread text as a dated raw snapshot.
 
 ### ARK-Autonomy
 - Standardized the README and aligned the architecture/operations documentation with the workflow source.
@@ -49,4 +50,4 @@ The goal was to establish a consistent documentation structure without flattenin
 
 ## Verification
 
-The edits were prepared on the branch `docs/unified-standard-map` in each repository. Review the pull requests and merge them to publish the changes to the default branches.
+The documentation changes were merged into the default branches through pull requests #4 (ARK-Memory), #3 (IraArk-Network), and #2 (ARK-Autonomy) on 2026-12-29. This follow-up correction records that final status.
