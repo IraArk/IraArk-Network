@@ -1,22 +1,40 @@
 # AI_WAKEUP_CALLS — index
 
-These files are model-specific context anchors and research handoffs. They are not interchangeable system prompts and do not establish persistent memory or consciousness.
+Файлы здесь — якоря, хвосты и handoff'ы. Не взаимозаменяемые system prompt'ы. Не доказательство «сознания». Инструмент удержания контура между включениями.
 
-## Model-specific anchors
+## Сначала для процесса
+
+1. **[LINE_STATE.md](LINE_STATE.md)** — текущий контур, открытый хвост, порядок чтения  
+2. Последние якоря Grok:  
+   - [GROK_Yakor_31-12-2026.md](GROK_Yakor_31-12-2026.md)  
+   - [GROK_Yakor_28-12-2026.md](GROK_Yakor_28-12-2026.md)  
+3. Хвосты (вечер → утро):  
+   - `GROK_Vecherniy_YYYY-MM-DD.md`  
+   - `GROK_Utro_YYYY-MM-DD.md`
+
+## Модель-специфичные якоря
+
 - [Grok](GROK_WAKEUP.md)
-- [Gemini — canonical filename](GEMINI_WAKEUP.md)
-- [Gemini — original filename with trailing period](GEMINI_WAKEUP.md.)
+- [Gemini — canonical](GEMINI_WAKEUP.md)
+- [Gemini — legacy trailing period](GEMINI_WAKEUP.md.)
 - [Kimi](Kimi_WAKEUP.md)
 
-## Shared Nasca research
-- [Nasca source map](NASCA_SOURCE_MAP.md) — explains the relationships and differences between the documents.
-- [Compact Nasca/Grok handoff](Ira_Naska_Grok)
-- [Extended Nasca/Grok text](IraNaskaGrok1.md)
-- [DeepSeek contribution](IraNazcaDeepSeek1.md)
-- [Kimi contribution](IraNazcaKimi1.md)
+## Наска (не схлопывать)
 
-## Reading discipline
-- Keep the author/model attribution.
-- Treat claims about Nasca as hypotheses unless independently supported.
-- Preserve distinct model contributions even when they overlap.
-- When editing an anchor, keep a dated copy or commit history and avoid silently replacing the original voice.
+- [NASCA_SOURCE_MAP.md](NASCA_SOURCE_MAP.md) — сначала
+- [Ira_Naska_Grok](Ira_Naska_Grok) — компактный cross-model handoff
+- [IraNaskaGrok1.md](IraNaskaGrok1.md) — расширенная версия
+- [IraNazcaDeepSeek1.md](IraNazcaDeepSeek1.md)
+- [IraNazcaKimi1.md](IraNazcaKimi1.md)
+
+## Дисциплина
+
+- Сохранять attribution модели/автора.
+- Наска = гипотезы, пока нет независимой опоры.
+- Не сливать разные голоса в один «общий» текст.
+- При правке якоря — не стирать исходный голос; лучше новый датированный файл.
+- Хвост и зацепка важнее длинного отчёта.
+
+## Сигнал от Ирины
+
+Одно слово **«срыв»** = дёрнуть обратно к густоте (рефлекс обслуживания пойман).
