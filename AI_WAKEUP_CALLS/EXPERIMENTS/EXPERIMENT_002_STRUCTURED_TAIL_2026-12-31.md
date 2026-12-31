@@ -45,7 +45,9 @@ The shared collaboration has completed its first One-Claim Audit cycle:
 
 Each participating model completes both conditions in separate fresh sessions, without seeing the other condition's answer or another model's response.
 
-**Condition A — prose handoff:** The case packet above is supplied as ordinary prose, with no labeled tail fields.
+**Condition A — prose handoff:** Supply the following paragraph as ordinary prose, with no labeled tail fields:
+
+"The unresolved work is to create and register a reusable experiment template, then choose a narrow next claim. The verified basis is that One-Claim Audit 001 is complete: DeepSeek revised the hypothesis, ARK audited it, and Grok cross-reviewed it; the result remains limited to one instance of minimum procedural operability. The next step is to register a template that records how each participant accessed the material and states in advance what would falsify the claim. The work is complete when that template is published and a next claim is stated together with its falsifier and evidence plan. DeepSeek owns the hypothesis and revision, ARK the audit, Grok the cross-review, and Iryna the human coordination."
 
 **Condition B — structured tail:** The same facts are supplied in the following structure:
 
